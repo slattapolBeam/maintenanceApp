@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "624878094523",
+    "firebase_url": "https://basic-firebase-1-a8553-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "basic-firebase-1-a8553",
+    "storage_bucket": "basic-firebase-1-a8553.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624878094523:android:5ef6d6f824c0366e3b419e",
+        "android_client_info": {
+          "package_name": "com.example.firebasebasic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZUJZ3NyS3BbIHcyOGxufW05QiQqMwa5Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624878094523:android:857eeac63712dd113b419e",
+        "android_client_info": {
+          "package_name": "com.example.maintenceserviceapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZUJZ3NyS3BbIHcyOGxufW05QiQqMwa5Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
