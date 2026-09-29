@@ -1,32 +1,36 @@
 [versions]
-agp = "9.2.1"
-googleServices = "4.4.2" # เพิ่ม: Google Services Plugin
-firebaseBom = "33.9.0"   # เพิ่ม: Firebase BoM
-coreKtx = "1.19.0"
-junit = "4.13.2"
-junitVersion = "1.3.0"
-espressoCore = "3.7.0"
-appcompat = "1.7.1"
-material = "1.14.0"
-activityKtx = "1.13.0"
-constraintlayout = "2.2.2"
+agp = "9.2.1" # Android Gradle Plugin version
+googleServices = "4.4.2" # Google Services plugin version for Firebase support
+firebaseBom = "33.9.0"   # Firebase Bill of Materials version (centralized version control)
+coreKtx = "1.19.0" # Core Kotlin extensions version
+junit = "4.13.2" # JUnit 4 for unit testing
+junitVersion = "1.3.0" # AndroidX JUnit extension version
+espressoCore = "3.7.0" # Espresso for UI testing
+appcompat = "1.7.1" # AndroidX AppCompat version for backward compatibility
+material = "1.14.0" # Google Material Design components version
+activityKtx = "1.13.0" # Activity Kotlin extensions version
+constraintlayout = "2.2.2" # ConstraintLayout version
 
 [libraries]
+# Core AndroidX libraries
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+# Unit Testing library
 junit = { group = "junit", name = "junit", version.ref = "junit" }
+# AndroidX Testing libraries
 androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
 androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+# UI Components libraries
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
 material = { group = "com.google.android.material", name = "material", version.ref = "material" }
 androidx-activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "activityKtx" }
 androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
 
-# Firebase Libraries (เพิ่มใหม่)
-firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom" }
-firebase-auth = { group = "com.google.firebase", name = "firebase-auth" }
-firebase-firestore = { group = "com.google.firebase", name = "firebase-firestore" }
+# Firebase Libraries
+firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom" } # Manage Firebase library versions
+firebase-auth = { group = "com.google.firebase", name = "firebase-auth" } # Firebase Authentication
+firebase-firestore = { group = "com.google.firebase", name = "firebase-firestore" } # Cloud Firestore Database
 
 [plugins]
-android-application = { id = "com.android.application", version.ref = "agp" }
-google-services = { id = "com.google.gms.google-services", version.ref = "googleServices" } # เพิ่ม: Google Services Plugin
-
+# Define plugins used in the project
+android-application = { id = "com.android.application", version.ref = "agp" } # Android Application plugin
+google-services = { id = "com.google.gms.google-services", version.ref = "googleServices" } # Google Services plugin

@@ -1,5 +1,7 @@
-// Top-level build file where you can add configuration options common to all sub-projects/modules.
+// Top-level build file: configuration common to all sub-projects/modules.
 plugins {
-    alias(libs.plugins.android.application) apply false
-    alias(libs.plugins.google.services) apply false // เพิ่ม: Google Services plugin สำหรับ Firebase
+    // Android Application plugin defined in libs.versions.toml
+    alias(libs.plugins.android.application) apply false 
+    // Google Services plugin for Firebase, applied at module level later
+    alias(libs.plugins.google.services) apply false
 }

@@ -5,9 +5,30 @@
     android:orientation="vertical"
     android:padding="24dp">
 
-    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="หน้าแจ้งซ่อม (User)" android:textSize="24sp" android:layout_marginBottom="16dp"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="หน้าแจ้งซ่อม (User)"
+        android:textSize="24sp"
+        android:layout_marginBottom="16dp" />
 
-    <EditText android:id="@+id/etIssue" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="พิมพ์รายละเอียด (เช่น ห้อง 101 แอร์พัง)" />
+    <EditText
+        android:id="@+id/etIssue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="พิมพ์รายละเอียด (เช่น ห้อง 101 แอร์พัง)" />
 
-    <Button android:id="@+id/btnSubmit" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ส่งเรื่อง" android:layout_marginTop="16dp"/>
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ส่งเรื่อง"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ออกจากระบบ"
+        android:layout_marginTop="8dp" />
 </LinearLayout>
